@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Netflix</string>
+    <string name="lan_amento">Lançamento</string>
+    <string name="empolgante">Cyberpunk</string>
+    <string name="deus">Mistério</string>
+    <string name="esperan_a">Ação</string>
+    <string name="filmes">Filmes</string>
+    <string name="minha_lista">Minha Lista</string>
+    <string name="detalhes">DETALHES</string>
+    <string name="minha_listaa">MINHA LISTA</string>
+    <string name="assistir">Assistir</string>
+    <string name="s_ries">Séries</string>
+</resources>
